@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ps4eg\\source\\repos\\Lesson2_HomeWork\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDCF62E1-8992-4568-B088-829956F8E1A9}|Lesson2_HomeWork\\Lesson2_HomeWork.csproj|c:\\users\\ps4eg\\source\\repos\\lesson2_homework\\lesson2_homework\\lesson2_homework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CDCF62E1-8992-4568-B088-829956F8E1A9}|Lesson2_HomeWork\\Lesson2_HomeWork.csproj|solutionrelative:lesson2_homework\\lesson2_homework.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDCF62E1-8992-4568-B088-829956F8E1A9}|Lesson2_HomeWork\\Lesson2_HomeWork.csproj|c:\\users\\ps4eg\\source\\repos\\lesson2_homework\\lesson2_homework\\filename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDCF62E1-8992-4568-B088-829956F8E1A9}|Lesson2_HomeWork\\Lesson2_HomeWork.csproj|solutionrelative:lesson2_homework\\filename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Lesson2_HomeWork.csproj",
+              "DocumentMoniker": "C:\\Users\\ps4eg\\source\\repos\\Lesson2_HomeWork\\Lesson2_HomeWork\\Lesson2_HomeWork.csproj",
+              "RelativeDocumentMoniker": "Lesson2_HomeWork\\Lesson2_HomeWork.csproj",
+              "ToolTip": "C:\\Users\\ps4eg\\source\\repos\\Lesson2_HomeWork\\Lesson2_HomeWork\\Lesson2_HomeWork.csproj",
+              "RelativeToolTip": "Lesson2_HomeWork\\Lesson2_HomeWork.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-27T21:53:23.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileName.cs",
+              "DocumentMoniker": "C:\\Users\\ps4eg\\source\\repos\\Lesson2_HomeWork\\Lesson2_HomeWork\\FileName.cs",
+              "RelativeDocumentMoniker": "Lesson2_HomeWork\\FileName.cs",
+              "ToolTip": "C:\\Users\\ps4eg\\source\\repos\\Lesson2_HomeWork\\Lesson2_HomeWork\\FileName.cs",
+              "RelativeToolTip": "Lesson2_HomeWork\\FileName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T14:59:11.457Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
